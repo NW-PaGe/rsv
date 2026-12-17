@@ -4,6 +4,7 @@ We use this CHANGELOG to document breaking changes, bug fixes, and config value 
 
 ## 2026
 
+* 16 Dec 2026: Update config file to incorporate upstream changes, including switching to the Nextclade dataset - see See 01 Dec 2026 in `CHANGELOG.md` in root directory for all upstream changes
 * 09 Oct 2026: Updated config to use augur subsampling instead of augur filter in response to edits to upstream build. Under this update, the sampling scheme has modest changes, making use of 4 sample groups instead of 2:
   * The prior approach created 2 sample subsets (defined via separate rules): 1 WA focused & 1 global. The WA subset was always filtered at 12Y, while the global subset was filtered based on the build resolution defined in the config.
   * This keeps the WA vs global sampling approach but also adds in the time-based subsampling approach used in the primary Nextstrain build
